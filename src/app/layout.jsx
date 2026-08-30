@@ -16,8 +16,8 @@ export default function RootLayout({ children }) {
           crossOrigin="anonymous"
         ></script>
       </head>
-      <body className="antialiased bg-gray-100 text-gray-900">
-        <main className="container mx-auto p-6">{children}</main>
+      <body className="antialiased text-gray-900" suppressHydrationWarning>
+        <main>{children}</main>
       </body>
     </html>
   );
